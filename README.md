@@ -1,4 +1,4 @@
-# BeggingContract 讨饭合约（作业二）
+# BeggingContract 讨饭合约
 
 MetaNodeAcademy LearningRoadmap [`contract/homework02.md`](https://github.com/MetaNodeAcademy/LearningRoadmap/blob/main/contract/homework02.md) 的实现，使用 Foundry 开发与测试。
 
